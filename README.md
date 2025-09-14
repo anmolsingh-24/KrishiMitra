@@ -1,2 +1,2 @@
 # KrishiMitra
-SIH project
+SIH project made my Umesh dudi 
